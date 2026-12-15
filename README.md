@@ -20,5 +20,3 @@ python train_ring_ps.py --method ring --world_size 4
 - Submit all source files, this README with final run instructions and a 2–3 page report.
 
 ## AI use
-
-OpenAI Codex generated the initial script skeletons and README. The request was to create the required project files with minimal starter code. No report text was generated.
