@@ -1,7 +1,3 @@
-"""Shared PS/Ring training step and offline test on synthetic data.
-OpenAI Codex assisted with the shared interface and correctness check.
-Main prompt: "修改train_ring_ps.py，将它改编成接口student3和student4的形式"
-"""
 
 import argparse
 from copy import deepcopy

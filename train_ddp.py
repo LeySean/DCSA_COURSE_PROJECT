@@ -1,4 +1,4 @@
-"""CPU training with PyTorch DDP. Starter code by OpenAI Codex."""
+"""CPU training with PyTorch DDP."""
 
 import argparse
 

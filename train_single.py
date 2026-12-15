@@ -1,4 +1,4 @@
-"""Single-process CPU baseline. Starter code by OpenAI Codex."""
+"""Single-process CPU baseline."""
 
 import torch
 
